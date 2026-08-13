@@ -45,6 +45,7 @@ schema.sql
 
 # IDE
 .idea/
+.opencode/
 .vscode/
 *.swp
 *.swo
